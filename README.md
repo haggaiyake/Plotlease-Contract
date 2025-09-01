@@ -120,3 +120,4 @@ Deploy using Clarinet:
 clarinet deployments generate --devnet
 clarinet deployments apply
 ```
+

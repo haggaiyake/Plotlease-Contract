@@ -9,6 +9,15 @@ requirements = []
 path = 'contracts/Plotlease.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.plot-auction]
+path = 'contracts/plot-auction.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.plot-insurance]
+path = 'contracts/plot-insurance.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
